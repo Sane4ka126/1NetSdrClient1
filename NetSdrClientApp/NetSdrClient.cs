@@ -146,6 +146,7 @@ private void _udpClient_MessageReceived(object? sender, byte[] e)
                 return null;
             }
 
+            
             responseTaskSource = new TaskCompletionSource<byte[]>(TaskCreationOptions.RunContinuationsAsynchronously);
             var responseTask = responseTaskSource.Task;
 
